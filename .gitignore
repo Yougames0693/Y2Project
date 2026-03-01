@@ -1,2 +1,6 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
 .vs/
-test/
+*.VC.db
